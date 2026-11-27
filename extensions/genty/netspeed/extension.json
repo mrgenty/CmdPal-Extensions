@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "genty.netspeed",
+  "title": "NetSpeed",
+  "shortDescription": "Internet speed test powered by Measurement Lab: download, upload, latency, jitter and bufferbloat, with live results.",
+  "description": "NetSpeed measures your Internet connection directly from Command Palette using the open Measurement Lab (M-Lab) platform.\n\n- Multi-stream download and upload test (MSAK, 4 TCP streams) for fast connections, with automatic ndt7 fallback\n- Nearest-server selection with M-Lab Locate and round-trip-time ranking\n- Steady-state speed after TCP ramp-up, plus the full-phase average\n- Idle latency, jitter, latency under load and a bufferbloat grade\n- Live Mbps while testing, Cancel, and Copy result (without your IP address)\n- No telemetry and no bundled executables\n\nM-Lab publishes every test result, including your public IP address, as open data. NetSpeed explains this and asks for your consent before the first test, and limits tests to 40 per 24 hours as required by the M-Lab Acceptable Use Policy.",
+  "author": {
+    "name": "g_",
+    "url": "https://genty.me/"
+  },
+  "icon": "icon.png",
+  "homepage": "https://github.com/mrgenty/NetSpeed-CmdPal",
+  "tags": ["speedtest", "network", "internet", "latency", "m-lab"],
+  "categories": ["utilities-and-tools"],
+  "installSources": [
+    {
+      "type": "winget",
+      "id": "genty.NetSpeed"
+    }
+  ]
+}
